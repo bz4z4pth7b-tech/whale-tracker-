@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17T23:42:07.923289+00:00",
-  "market_as_of": "2026-12-16",
-  "market_fetched_at": "2026-12-17T23:42:07.923289+00:00",
+  "updated_at": "2026-12-18T05:39:23.737302+00:00",
+  "market_as_of": "2026-12-17",
+  "market_fetched_at": "2026-12-18T05:39:23.737302+00:00",
   "market_status": "partial",
   "whale_fetched_at": null,
-  "whale_checked_at": "2026-12-17T23:42:07.923289+00:00",
+  "whale_checked_at": "2026-12-18T05:39:23.737302+00:00",
   "whale_status": "unavailable",
   "managers": [
     {
@@ -75,14 +75,14 @@
     },
     {
       "symbol": "KOS",
-      "date": "2026-12-16",
-      "price": 1.4600000381469727,
-      "volume": 20412200,
-      "daily_dollar_volume": 29801812.778663635,
-      "change": 0.09774435416307958,
-      "relative_volume": 1.1861782416991726,
-      "dollar_volume": 27837517.230588794,
-      "momentum": -0.06410250532086104,
+      "date": "2026-12-17",
+      "price": 1.4800000190734863,
+      "volume": 16850800,
+      "daily_dollar_volume": 24939184.321403503,
+      "change": 0.013698616715036138,
+      "relative_volume": 0.953786295222748,
+      "dollar_volume": 28187326.43559277,
+      "momentum": -0.05732486010942195,
       "signals": [],
       "eligible": true,
       "exclusions": [],
@@ -179,19 +179,19 @@
       "source": "https://finance.yahoo.com/quote/MARA/history/"
     },
     {
-      "symbol": "PLUG",
-      "date": "2026-12-16",
-      "price": 1.0,
-      "volume": 59233100,
-      "daily_dollar_volume": 59233100.0,
-      "change": -0.009900980750178201,
-      "relative_volume": 0.8108267008520216,
-      "dollar_volume": 78329267.38626689,
-      "momentum": -0.08256883543354943,
+      "symbol": "RIG",
+      "date": "2026-12-17",
+      "price": 4.670000076293945,
+      "volume": 63527600,
+      "daily_dollar_volume": 296673896.84677124,
+      "change": 0.06621003522280589,
+      "relative_volume": 0.897261385025338,
+      "dollar_volume": 344732617.3642349,
+      "momentum": -0.02708335609899537,
       "signals": [],
       "eligible": true,
       "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/PLUG/history/"
+      "source": "https://finance.yahoo.com/quote/RIG/history/"
     },
     {
       "symbol": "GRAB",
@@ -269,19 +269,19 @@
       "source": "https://finance.yahoo.com/quote/LCID/history/"
     },
     {
-      "symbol": "RIG",
-      "date": "2026-12-16",
-      "price": 4.380000114440918,
-      "volume": 42524100,
-      "daily_dollar_volume": 186255562.86649704,
-      "change": 0.0045871514481794495,
-      "relative_volume": 0.6063053670816483,
-      "dollar_volume": 342783178.3651781,
-      "momentum": -0.10975608810554927,
+      "symbol": "PLUG",
+      "date": "2026-12-17",
+      "price": 1.0700000524520874,
+      "volume": 44475600,
+      "daily_dollar_volume": 47588894.33283806,
+      "change": 0.0700000524520874,
+      "relative_volume": 0.6187734371625095,
+      "dollar_volume": 76946710.33355087,
+      "momentum": 0.009434066238082961,
       "signals": [],
       "eligible": true,
       "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/RIG/history/"
+      "source": "https://finance.yahoo.com/quote/PLUG/history/"
     },
     {
       "symbol": "TLRY",
@@ -314,6 +314,40 @@
       "source": "https://finance.yahoo.com/quote/NIO/history/"
     },
     {
+      "symbol": "FCEL",
+      "date": "2026-12-17",
+      "price": 7.5,
+      "volume": 16452200,
+      "daily_dollar_volume": 123391500.0,
+      "change": -0.06483795861386654,
+      "relative_volume": 2.622618936602481,
+      "dollar_volume": 54819138.51789713,
+      "momentum": -0.11556598999271694,
+      "signals": [],
+      "eligible": false,
+      "exclusions": [
+        "Outside $0.25\u2013$5 band"
+      ],
+      "source": "https://finance.yahoo.com/quote/FCEL/history/"
+    },
+    {
+      "symbol": "BLNK",
+      "date": "2026-12-17",
+      "price": 4.489999771118164,
+      "volume": 266500,
+      "daily_dollar_volume": 1196584.9390029907,
+      "change": 0.14249356103015032,
+      "relative_volume": 1.9233531153629362,
+      "dollar_volume": 902665.9291005135,
+      "momentum": -0.2516667048136393,
+      "signals": [],
+      "eligible": false,
+      "exclusions": [
+        "Average daily dollar volume below $1M"
+      ],
+      "source": "https://finance.yahoo.com/quote/BLNK/history/"
+    },
+    {
       "symbol": "SOFI",
       "date": "2026-12-16",
       "price": 11.979999542236328,
@@ -329,23 +363,6 @@
         "Outside $0.25\u2013$5 band"
       ],
       "source": "https://finance.yahoo.com/quote/SOFI/history/"
-    },
-    {
-      "symbol": "FCEL",
-      "date": "2026-12-16",
-      "price": 8.020000457763672,
-      "volume": 5878000,
-      "daily_dollar_volume": 47141562.69073486,
-      "change": 0.06507307228452164,
-      "relative_volume": 0.949551636514606,
-      "dollar_volume": 54202769.133360386,
-      "momentum": -0.09988769976319767,
-      "signals": [],
-      "eligible": false,
-      "exclusions": [
-        "Outside $0.25\u2013$5 band"
-      ],
-      "source": "https://finance.yahoo.com/quote/FCEL/history/"
     },
     {
       "symbol": "RIVN",
@@ -380,23 +397,6 @@
         "Outside $0.25\u2013$5 band"
       ],
       "source": "https://finance.yahoo.com/quote/DNA/history/"
-    },
-    {
-      "symbol": "BLNK",
-      "date": "2026-12-16",
-      "price": 3.930000066757202,
-      "volume": 107300,
-      "daily_dollar_volume": 421689.0071630478,
-      "change": 0.02343754026029976,
-      "relative_volume": 0.7971149342417323,
-      "dollar_volume": 898225.995066309,
-      "momentum": -0.3701922738928284,
-      "signals": [],
-      "eligible": false,
-      "exclusions": [
-        "Average daily dollar volume below $1M"
-      ],
-      "source": "https://finance.yahoo.com/quote/BLNK/history/"
     },
     {
       "symbol": "HIMS",
@@ -1299,6 +1299,10 @@
           },
           {
             "date": "2026-12-16",
+            "equity": 0.9593314504333507
+          },
+          {
+            "date": "2026-12-17",
             "equity": 0.9593314504333507
           }
         ],
@@ -2282,6 +2286,10 @@
           },
           {
             "date": "2026-12-16",
+            "equity": 0.951779135386015
+          },
+          {
+            "date": "2026-12-17",
             "equity": 0.951779135386015
           }
         ],
@@ -3419,6 +3427,10 @@
           },
           {
             "date": "2026-12-16",
+            "equity": 0.9396733549849801
+          },
+          {
+            "date": "2026-12-17",
             "equity": 0.9396733549849801
           }
         ],
