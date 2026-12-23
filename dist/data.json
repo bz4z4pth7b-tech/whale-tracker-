@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23T11:40:07.595468+00:00",
+  "updated_at": "2026-12-23T19:10:33.270573+00:00",
   "market_as_of": "2026-12-21",
-  "market_fetched_at": "2026-12-23T11:40:07.595468+00:00",
+  "market_fetched_at": "2026-12-23T19:10:33.270573+00:00",
   "market_status": "partial",
   "whale_fetched_at": null,
-  "whale_checked_at": "2026-12-23T11:40:07.595468+00:00",
+  "whale_checked_at": "2026-12-23T19:10:33.270573+00:00",
   "whale_status": "unavailable",
   "managers": [
     {
