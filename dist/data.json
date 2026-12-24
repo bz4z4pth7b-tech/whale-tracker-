@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23T19:10:33.270573+00:00",
-  "market_as_of": "2026-12-21",
-  "market_fetched_at": "2026-12-23T19:10:33.270573+00:00",
+  "updated_at": "2026-12-24T00:31:15.381921+00:00",
+  "market_as_of": "2026-12-23",
+  "market_fetched_at": "2026-12-24T00:31:15.381921+00:00",
   "market_status": "partial",
   "whale_fetched_at": null,
-  "whale_checked_at": "2026-12-23T19:10:33.270573+00:00",
+  "whale_checked_at": "2026-12-24T00:31:15.381921+00:00",
   "whale_status": "unavailable",
   "managers": [
     {
@@ -59,15 +59,63 @@
   "universe_count": 30,
   "screen": [
     {
+      "symbol": "GPRO",
+      "date": "2026-12-23",
+      "price": 0.7300000190734863,
+      "volume": 177358112,
+      "daily_dollar_volume": 129471425.14283752,
+      "change": 0.51138717097049,
+      "relative_volume": 18.466676072249452,
+      "dollar_volume": 4858194.231091291,
+      "momentum": 0.5869565344149763,
+      "signals": [
+        "breakout",
+        "momentum"
+      ],
+      "eligible": true,
+      "exclusions": [],
+      "source": "https://finance.yahoo.com/quote/GPRO/history/"
+    },
+    {
+      "symbol": "KOS",
+      "date": "2026-12-23",
+      "price": 1.6799999475479126,
+      "volume": 20551313,
+      "daily_dollar_volume": 34526204.762040734,
+      "change": 0.13513508506549265,
+      "relative_volume": 1.2121268045453915,
+      "dollar_volume": 26377665.52558303,
+      "momentum": 0.2631578145406468,
+      "signals": [],
+      "eligible": true,
+      "exclusions": [],
+      "source": "https://finance.yahoo.com/quote/KOS/history/"
+    },
+    {
+      "symbol": "BBAI",
+      "date": "2026-12-23",
+      "price": 1.6100000143051147,
+      "volume": 24955737,
+      "daily_dollar_volume": 40178736.92699468,
+      "change": -0.1055555239135828,
+      "relative_volume": 1.177368443400232,
+      "dollar_volume": 37478572.39798784,
+      "momentum": 0.03870971860300254,
+      "signals": [],
+      "eligible": true,
+      "exclusions": [],
+      "source": "https://finance.yahoo.com/quote/BBAI/history/"
+    },
+    {
       "symbol": "SNDL",
-      "date": "2026-12-21",
-      "price": 1.2300000190734863,
-      "volume": 2586900,
-      "daily_dollar_volume": 3181887.049341202,
-      "change": -0.04651158492543972,
-      "relative_volume": 1.756170084213885,
-      "dollar_volume": 1922323.0815064907,
-      "momentum": -0.09558823078252043,
+      "date": "2026-12-23",
+      "price": 1.190000057220459,
+      "volume": 1713361,
+      "daily_dollar_volume": 2038899.6880393028,
+      "change": -0.03252029368516418,
+      "relative_volume": 1.1628463031586378,
+      "dollar_volume": 1930534.2395079136,
+      "momentum": -0.09848484095900978,
       "signals": [],
       "eligible": true,
       "exclusions": [],
@@ -75,230 +123,106 @@
     },
     {
       "symbol": "SOUN",
-      "date": "2026-12-21",
-      "price": 2.8299999237060547,
-      "volume": 25773000,
-      "daily_dollar_volume": 72937588.03367615,
-      "change": 0.040441137477498224,
-      "relative_volume": 1.5162042007557195,
-      "dollar_volume": 46917427.91946292,
-      "momentum": 0.15040645521200458,
-      "signals": [
-        "momentum"
-      ],
+      "date": "2026-12-23",
+      "price": 2.5399999618530273,
+      "volume": 18349191,
+      "daily_dollar_volume": 46606944.44003391,
+      "change": -0.10247348751630181,
+      "relative_volume": 1.0808595774860277,
+      "dollar_volume": 47143798.058627844,
+      "momentum": 0.0762712181179539,
+      "signals": [],
       "eligible": true,
       "exclusions": [],
       "source": "https://finance.yahoo.com/quote/SOUN/history/"
     },
     {
-      "symbol": "BBAI",
-      "date": "2026-12-21",
-      "price": 1.7999999523162842,
-      "volume": 30285800,
-      "daily_dollar_volume": 54514438.55586052,
-      "change": -0.021739174096029212,
-      "relative_volume": 1.4675009339717129,
-      "dollar_volume": 36262951.311211586,
-      "momentum": 0.13207541794288713,
+      "symbol": "OPEN",
+      "date": "2026-12-23",
+      "price": 1.1699999570846558,
+      "volume": 40466776,
+      "daily_dollar_volume": 47346126.18335438,
+      "change": 0.01739128812274293,
+      "relative_volume": 0.8949965331879521,
+      "dollar_volume": 49692814.963319,
+      "momentum": 0.2648648021689646,
       "signals": [],
       "eligible": true,
       "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/BBAI/history/"
-    },
-    {
-      "symbol": "JOBY",
-      "date": "2026-12-21",
-      "price": 3.819999933242798,
-      "volume": 29800100,
-      "daily_dollar_volume": 113836380.0106287,
-      "change": 0.010582000570312333,
-      "relative_volume": 1.2367721848378879,
-      "dollar_volume": 89739772.5852263,
-      "momentum": 0.04657529683112327,
-      "signals": [],
-      "eligible": true,
-      "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/JOBY/history/"
-    },
-    {
-      "symbol": "GPRO",
-      "date": "2026-12-21",
-      "price": 0.4830000102519989,
-      "volume": 11321700,
-      "daily_dollar_volume": 5468381.216070056,
-      "change": 0.0522876237121046,
-      "relative_volume": 1.2058857988858946,
-      "dollar_volume": 4762859.655971229,
-      "momentum": 0.03870969147802916,
-      "signals": [],
-      "eligible": true,
-      "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/GPRO/history/"
-    },
-    {
-      "symbol": "LCID",
-      "date": "2026-12-21",
-      "price": 3.119999885559082,
-      "volume": 14091700,
-      "daily_dollar_volume": 43966102.387332916,
-      "change": 0.0,
-      "relative_volume": 1.1343206930998315,
-      "dollar_volume": 33826734.019213915,
-      "momentum": 0.13043474505063335,
-      "signals": [],
-      "eligible": true,
-      "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/LCID/history/"
-    },
-    {
-      "symbol": "CLOV",
-      "date": "2026-12-21",
-      "price": 4.289999961853027,
-      "volume": 4539300,
-      "daily_dollar_volume": 19473596.826839447,
-      "change": 0.02877695044690043,
-      "relative_volume": 1.1250232350645006,
-      "dollar_volume": 15776170.861496925,
-      "momentum": 0.14095743955692708,
-      "signals": [],
-      "eligible": true,
-      "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/CLOV/history/"
+      "source": "https://finance.yahoo.com/quote/OPEN/history/"
     },
     {
       "symbol": "TLRY",
-      "date": "2026-12-21",
-      "price": 1.7999999523162842,
-      "volume": 5497200,
-      "daily_dollar_volume": 9894959.737873077,
-      "change": -0.0322580975953628,
-      "relative_volume": 1.1099377916332673,
-      "dollar_volume": 9511685.946760774,
-      "momentum": -0.037433183034006445,
+      "date": "2026-12-23",
+      "price": 1.7200000286102295,
+      "volume": 4269795,
+      "daily_dollar_volume": 7344047.522159815,
+      "change": -0.04444440323629384,
+      "relative_volume": 0.8834302325581396,
+      "dollar_volume": 9261074.639295936,
+      "momentum": -0.04444440323629384,
       "signals": [],
       "eligible": true,
       "exclusions": [],
       "source": "https://finance.yahoo.com/quote/TLRY/history/"
     },
     {
-      "symbol": "OPEN",
-      "date": "2026-12-21",
-      "price": 1.149999976158142,
-      "volume": 51113400,
-      "daily_dollar_volume": 58780408.78136158,
-      "change": -0.008620681681899223,
-      "relative_volume": 1.0867052760485765,
-      "dollar_volume": 52465022.39469856,
-      "momentum": 0.2472884896512566,
-      "signals": [
-        "pullback"
-      ],
-      "eligible": true,
-      "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/OPEN/history/"
-    },
-    {
-      "symbol": "GRAB",
-      "date": "2026-12-21",
-      "price": 2.690000057220459,
-      "volume": 74901400,
-      "daily_dollar_volume": 201484770.2858925,
-      "change": -0.011029401130226768,
-      "relative_volume": 1.0255089557844128,
-      "dollar_volume": 203881944.41350937,
-      "momentum": -0.03928567748896872,
-      "signals": [],
-      "eligible": true,
-      "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/GRAB/history/"
-    },
-    {
       "symbol": "ACHR",
-      "date": "2026-12-21",
-      "price": 2.990000009536743,
-      "volume": 25236000,
-      "daily_dollar_volume": 75455640.24066925,
-      "change": 0.0067340002470883675,
-      "relative_volume": 1.0245394576184899,
-      "dollar_volume": 76169030.11498213,
-      "momentum": 0.0067340002470883675,
+      "date": "2026-12-23",
+      "price": 2.930000066757202,
+      "volume": 20841565,
+      "daily_dollar_volume": 61065786.84132457,
+      "change": -0.020066870430825556,
+      "relative_volume": 0.8663582679456546,
+      "dollar_volume": 74596622.11935878,
+      "momentum": 0.07326009021479507,
       "signals": [],
       "eligible": true,
       "exclusions": [],
       "source": "https://finance.yahoo.com/quote/ACHR/history/"
     },
     {
-      "symbol": "RXRX",
-      "date": "2026-12-21",
-      "price": 3.1700000762939453,
-      "volume": 19412800,
-      "daily_dollar_volume": 61538577.4810791,
-      "change": -0.024615361140324477,
-      "relative_volume": 0.9345821838290534,
-      "dollar_volume": 61697633.03126812,
-      "momentum": 0.14440436755296981,
+      "symbol": "LCID",
+      "date": "2026-12-23",
+      "price": 2.859999895095825,
+      "volume": 10488208,
+      "daily_dollar_volume": 29996273.779743195,
+      "change": -0.08333333333333337,
+      "relative_volume": 0.8492352338184544,
+      "dollar_volume": 34081451.63858056,
+      "momentum": 0.06319696440862721,
       "signals": [
         "pullback"
       ],
       "eligible": true,
       "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/RXRX/history/"
+      "source": "https://finance.yahoo.com/quote/LCID/history/"
     },
     {
-      "symbol": "MARA",
-      "date": "2026-12-21",
-      "price": 4.570000171661377,
-      "volume": 35663900,
-      "daily_dollar_volume": 162984029.12211418,
-      "change": -0.0932539273311519,
-      "relative_volume": 0.9292598197052672,
-      "dollar_volume": 200550672.43430614,
-      "momentum": 0.04337900736441225,
+      "symbol": "GRAB",
+      "date": "2026-12-23",
+      "price": 2.680000066757202,
+      "volume": 57876394,
+      "daily_dollar_volume": 155108739.78366613,
+      "change": -0.0037174684946251757,
+      "relative_volume": 0.820292622334751,
+      "dollar_volume": 196830420.427804,
+      "momentum": -0.02189778925938224,
       "signals": [],
       "eligible": true,
       "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/MARA/history/"
-    },
-    {
-      "symbol": "NIO",
-      "date": "2026-12-21",
-      "price": 2.75,
-      "volume": 47745500,
-      "daily_dollar_volume": 131300125.0,
-      "change": 0.0299625173858038,
-      "relative_volume": 0.7897045895671432,
-      "dollar_volume": 155477609.92056727,
-      "momentum": -0.003623184962974757,
-      "signals": [],
-      "eligible": true,
-      "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/NIO/history/"
-    },
-    {
-      "symbol": "KOS",
-      "date": "2026-12-21",
-      "price": 1.4800000190734863,
-      "volume": 10974400,
-      "daily_dollar_volume": 16242112.209320068,
-      "change": 0.0,
-      "relative_volume": 0.637429835322107,
-      "dollar_volume": 26903058.145790696,
-      "momentum": 0.08029198096514789,
-      "signals": [],
-      "eligible": true,
-      "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/KOS/history/"
+      "source": "https://finance.yahoo.com/quote/GRAB/history/"
     },
     {
       "symbol": "PLUG",
-      "date": "2026-12-21",
-      "price": 1.1200000047683716,
-      "volume": 43258000,
-      "daily_dollar_volume": 48448960.20627022,
-      "change": -0.008849549119871458,
-      "relative_volume": 0.5986533551705677,
-      "dollar_volume": 77688572.8484109,
-      "momentum": 0.07692312100935417,
+      "date": "2026-12-23",
+      "price": 1.1100000143051147,
+      "volume": 48239735,
+      "daily_dollar_volume": 53546106.540074944,
+      "change": -0.008928562875609058,
+      "relative_volume": 0.734134321295255,
+      "dollar_volume": 71747443.44566494,
+      "momentum": 0.09900992553078236,
       "signals": [
         "pullback"
       ],
@@ -307,15 +231,94 @@
       "source": "https://finance.yahoo.com/quote/PLUG/history/"
     },
     {
+      "symbol": "NIO",
+      "date": "2026-12-23",
+      "price": 2.630000114440918,
+      "volume": 42956566,
+      "daily_dollar_volume": 112975773.49598885,
+      "change": -0.043636322021484375,
+      "relative_volume": 0.7301673391423332,
+      "dollar_volume": 152203170.9790647,
+      "momentum": 0.019379919462571227,
+      "signals": [
+        "pullback"
+      ],
+      "eligible": true,
+      "exclusions": [],
+      "source": "https://finance.yahoo.com/quote/NIO/history/"
+    },
+    {
+      "symbol": "CLOV",
+      "date": "2026-12-23",
+      "price": 4.03000020980835,
+      "volume": 2698802,
+      "daily_dollar_volume": 10876172.626231194,
+      "change": -0.06060600334652988,
+      "relative_volume": 0.6921247403380094,
+      "dollar_volume": 15397669.745924473,
+      "momentum": 0.0775401603027075,
+      "signals": [
+        "pullback"
+      ],
+      "eligible": true,
+      "exclusions": [],
+      "source": "https://finance.yahoo.com/quote/CLOV/history/"
+    },
+    {
+      "symbol": "JOBY",
+      "date": "2026-12-23",
+      "price": 3.619999885559082,
+      "volume": 16417042,
+      "daily_dollar_volume": 59429690.16121864,
+      "change": -0.052356034340015234,
+      "relative_volume": 0.6879924935798148,
+      "dollar_volume": 89229421.75005913,
+      "momentum": 0.06784654086652564,
+      "signals": [],
+      "eligible": true,
+      "exclusions": [],
+      "source": "https://finance.yahoo.com/quote/JOBY/history/"
+    },
+    {
+      "symbol": "RXRX",
+      "date": "2026-12-23",
+      "price": 2.9000000953674316,
+      "volume": 13902590,
+      "daily_dollar_volume": 40317512.3258543,
+      "change": -0.08517349351050219,
+      "relative_volume": 0.6866013957141831,
+      "dollar_volume": 61114604.83408928,
+      "momentum": 0.07806692701856766,
+      "signals": [],
+      "eligible": true,
+      "exclusions": [],
+      "source": "https://finance.yahoo.com/quote/RXRX/history/"
+    },
+    {
+      "symbol": "MARA",
+      "date": "2026-12-23",
+      "price": 4.769999980926514,
+      "volume": 23024555,
+      "daily_dollar_volume": 109827126.91084146,
+      "change": 0.04376363276862394,
+      "relative_volume": 0.6084750250860405,
+      "dollar_volume": 196879621.03606462,
+      "momentum": 0.10672854855081892,
+      "signals": [],
+      "eligible": true,
+      "exclusions": [],
+      "source": "https://finance.yahoo.com/quote/MARA/history/"
+    },
+    {
       "symbol": "RIG",
-      "date": "2026-12-21",
-      "price": 4.929999828338623,
-      "volume": 39820900,
-      "daily_dollar_volume": 196317030.16428947,
-      "change": 0.01232031708203074,
-      "relative_volume": 0.5363282815188442,
-      "dollar_volume": 360750363.8371062,
-      "momentum": 0.14918411938846576,
+      "date": "2026-12-23",
+      "price": 4.789999961853027,
+      "volume": 29600774,
+      "daily_dollar_volume": 141787706.33082008,
+      "change": -0.028397539829686957,
+      "relative_volume": 0.39992593457274705,
+      "dollar_volume": 360253096.44207716,
+      "momentum": 0.09862381081901916,
       "signals": [],
       "eligible": true,
       "exclusions": [],
@@ -323,49 +326,31 @@
     },
     {
       "symbol": "BLNK",
-      "date": "2026-12-21",
-      "price": 5.920000076293945,
-      "volume": 334400,
-      "daily_dollar_volume": 1979648.0255126953,
-      "change": 0.13193117680766187,
-      "relative_volume": 2.0843942821275037,
-      "dollar_volume": 988226.7158017636,
-      "momentum": 0.35779814105695773,
-      "signals": [],
-      "eligible": false,
-      "exclusions": [
-        "Outside $0.25\u2013$5 band",
-        "Average daily dollar volume below $1M"
-      ],
-      "source": "https://finance.yahoo.com/quote/BLNK/history/"
-    },
-    {
-      "symbol": "CHPT",
-      "date": "2026-12-21",
-      "price": 12.880000114440918,
-      "volume": 2870300,
-      "daily_dollar_volume": 36969464.32847977,
-      "change": 0.08600341376817888,
-      "relative_volume": 1.7574323352120178,
-      "dollar_volume": 14755926.12881422,
-      "momentum": 0.5224586355039871,
+      "date": "2026-12-23",
+      "price": 6.690000057220459,
+      "volume": 308849,
+      "daily_dollar_volume": 2066199.8276724815,
+      "change": 0.1300675626694503,
+      "relative_volume": 1.8007186572781395,
+      "dollar_volume": 1032765.3579373837,
+      "momentum": 0.7421875538420875,
       "signals": [],
       "eligible": false,
       "exclusions": [
         "Outside $0.25\u2013$5 band"
       ],
-      "source": "https://finance.yahoo.com/quote/CHPT/history/"
+      "source": "https://finance.yahoo.com/quote/BLNK/history/"
     },
     {
       "symbol": "CGC",
-      "date": "2026-12-21",
-      "price": 0.414000004529953,
-      "volume": 3532800,
-      "daily_dollar_volume": 1462579.216003418,
-      "change": -0.011933162850772061,
-      "relative_volume": 1.6856047503059597,
-      "dollar_volume": 935309.2896327376,
-      "momentum": -0.06334840957749543,
+      "date": "2026-12-23",
+      "price": 0.4108999967575073,
+      "volume": 2457283,
+      "daily_dollar_volume": 1009697.5767322779,
+      "change": -0.00748794139740494,
+      "relative_volume": 1.1836651822379147,
+      "dollar_volume": 924528.4831503034,
+      "momentum": -0.05972542172842965,
       "signals": [],
       "eligible": false,
       "exclusions": [
@@ -374,32 +359,49 @@
       "source": "https://finance.yahoo.com/quote/CGC/history/"
     },
     {
-      "symbol": "RIVN",
-      "date": "2026-12-21",
-      "price": 13.859999656677246,
-      "volume": 45577200,
-      "daily_dollar_volume": 631699976.3523102,
-      "change": 0.10262529778614016,
-      "relative_volume": 1.3835308431283804,
-      "dollar_volume": 384808426.91257954,
-      "momentum": 0.162751641607914,
+      "symbol": "HIMS",
+      "date": "2026-12-23",
+      "price": 13.369999885559082,
+      "volume": 8898029,
+      "daily_dollar_volume": 118966646.7117014,
+      "change": -0.009629638106734673,
+      "relative_volume": 0.8332427956525057,
+      "dollar_volume": 148368747.294302,
+      "momentum": 0.11046511029235573,
       "signals": [],
       "eligible": false,
       "exclusions": [
         "Outside $0.25\u2013$5 band"
       ],
-      "source": "https://finance.yahoo.com/quote/RIVN/history/"
+      "source": "https://finance.yahoo.com/quote/HIMS/history/"
+    },
+    {
+      "symbol": "SOFI",
+      "date": "2026-12-23",
+      "price": 13.305000305175781,
+      "volume": 45438900,
+      "daily_dollar_volume": 604564578.3668518,
+      "change": 0.018759561844353456,
+      "relative_volume": 0.8326193107856129,
+      "dollar_volume": 706155918.3183336,
+      "momentum": 0.10506647403079095,
+      "signals": [],
+      "eligible": false,
+      "exclusions": [
+        "Outside $0.25\u2013$5 band"
+      ],
+      "source": "https://finance.yahoo.com/quote/SOFI/history/"
     },
     {
       "symbol": "DNA",
-      "date": "2026-12-21",
-      "price": 7.630000114440918,
-      "volume": 1937600,
-      "daily_dollar_volume": 14783888.221740723,
-      "change": 0.04951858795858266,
-      "relative_volume": 1.1368957161046536,
-      "dollar_volume": 12380111.508646011,
-      "momentum": 0.19218750011641528,
+      "date": "2026-12-23",
+      "price": 6.599999904632568,
+      "volume": 1258805,
+      "daily_dollar_volume": 8308112.879951,
+      "change": -0.13499347239312876,
+      "relative_volume": 0.7511060989835525,
+      "dollar_volume": 12185052.814955711,
+      "momentum": 0.06451614639885639,
       "signals": [],
       "eligible": false,
       "exclusions": [
@@ -409,14 +411,14 @@
     },
     {
       "symbol": "FCEL",
-      "date": "2026-12-21",
-      "price": 6.840000152587891,
-      "volume": 8097300,
-      "daily_dollar_volume": 55385533.23554993,
-      "change": -0.02425107999191345,
-      "relative_volume": 1.0704307276398717,
-      "dollar_volume": 64000399.09056902,
-      "momentum": -0.08433730325280187,
+      "date": "2026-12-23",
+      "price": 6.159999847412109,
+      "volume": 5721016,
+      "daily_dollar_volume": 35241457.68704224,
+      "change": -0.0994152470769325,
+      "relative_volume": 0.7496537070802832,
+      "dollar_volume": 64509492.68301487,
+      "momentum": -0.181938954080203,
       "signals": [],
       "eligible": false,
       "exclusions": [
@@ -425,49 +427,49 @@
       "source": "https://finance.yahoo.com/quote/FCEL/history/"
     },
     {
-      "symbol": "SOFI",
-      "date": "2026-12-21",
-      "price": 13.0600004196167,
-      "volume": 49707300,
-      "daily_dollar_volume": 649177358.8580132,
-      "change": -0.005331279071904227,
-      "relative_volume": 0.8893526043424629,
-      "dollar_volume": 721164479.034338,
-      "momentum": 0.04899603371058747,
+      "symbol": "RIVN",
+      "date": "2026-12-23",
+      "price": 13.079999923706055,
+      "volume": 23078208,
+      "daily_dollar_volume": 301862958.87927246,
+      "change": -0.05627703840493359,
+      "relative_volume": 0.6991610324998796,
+      "dollar_volume": 393532102.8990412,
+      "momentum": 0.12661501382417084,
       "signals": [],
       "eligible": false,
       "exclusions": [
         "Outside $0.25\u2013$5 band"
       ],
-      "source": "https://finance.yahoo.com/quote/SOFI/history/"
+      "source": "https://finance.yahoo.com/quote/RIVN/history/"
     },
     {
-      "symbol": "HIMS",
-      "date": "2026-12-21",
-      "price": 13.5,
-      "volume": 8733800,
-      "daily_dollar_volume": 117906300.0,
-      "change": 0.014274949240668189,
-      "relative_volume": 0.7905018136069168,
-      "dollar_volume": 154245704.60188866,
-      "momentum": 0.12033193247416119,
+      "symbol": "CHPT",
+      "date": "2026-12-23",
+      "price": 12.699999809265137,
+      "volume": 1078185,
+      "daily_dollar_volume": 13692949.294352531,
+      "change": -0.013975178849103154,
+      "relative_volume": 0.6229780521697931,
+      "dollar_volume": 16202799.732940197,
+      "momentum": 0.4399093252483661,
       "signals": [],
       "eligible": false,
       "exclusions": [
         "Outside $0.25\u2013$5 band"
       ],
-      "source": "https://finance.yahoo.com/quote/HIMS/history/"
+      "source": "https://finance.yahoo.com/quote/CHPT/history/"
     },
     {
       "symbol": "RIOT",
-      "date": "2026-12-21",
-      "price": 17.549999237060547,
-      "volume": 11848100,
-      "daily_dollar_volume": 207934145.96061707,
-      "change": -0.045677008181996936,
-      "relative_volume": 0.649307910359218,
-      "dollar_volume": 324798461.1598301,
-      "momentum": 0.08534317589705842,
+      "date": "2026-12-23",
+      "price": 17.809999465942383,
+      "volume": 9786572,
+      "daily_dollar_volume": 174298842.09340668,
+      "change": 0.014814828500550048,
+      "relative_volume": 0.5713323624870361,
+      "dollar_volume": 307437081.39077187,
+      "momentum": 0.09398026503475121,
       "signals": [],
       "eligible": false,
       "exclusions": [
@@ -477,14 +479,14 @@
     },
     {
       "symbol": "BNGO",
-      "date": "2026-12-21",
-      "price": 0.9300000071525574,
-      "volume": 69400,
-      "daily_dollar_volume": 64542.00049638748,
-      "change": 0.021978000384744734,
-      "relative_volume": 0.27657115530227555,
-      "dollar_volume": 252605.50203233957,
-      "momentum": -0.04123713430708065,
+      "date": "2026-12-23",
+      "price": 0.9157000184059143,
+      "volume": 39603,
+      "daily_dollar_volume": 36264.467828929424,
+      "change": -0.015376331867379522,
+      "relative_volume": 0.1636690498822168,
+      "dollar_volume": 245640.00214606524,
+      "momentum": -0.02585104177822717,
       "signals": [],
       "eligible": false,
       "exclusions": [
@@ -496,7 +498,7 @@
   "whales": [],
   "research": {
     "status": "historical_research",
-    "split_date": "2026-03-09",
+    "split_date": "2026-03-10",
     "selection": "Highest training return; never selected on test returns",
     "selected": "pullback",
     "strategies": [
@@ -510,10 +512,6 @@
         "win_rate": 0.2916666666666667,
         "profit_factor": 0.33270874574766574,
         "curve": [
-          {
-            "date": "2026-03-09",
-            "equity": 1.0
-          },
           {
             "date": "2026-03-10",
             "equity": 1.0
@@ -1309,6 +1307,10 @@
           {
             "date": "2026-12-21",
             "equity": 0.9593314504333507
+          },
+          {
+            "date": "2026-12-23",
+            "equity": 0.9593314504333507
           }
         ],
         "trade_log": [
@@ -1485,18 +1487,14 @@
       },
       {
         "name": "momentum",
-        "train_return": 0.011335814243046851,
-        "test_return": -0.04083626961562961,
-        "stress_return": -0.07108978612015217,
-        "drawdown": -0.057834264272189184,
-        "trades": 45,
-        "win_rate": 0.4222222222222222,
-        "profit_factor": 0.502150850334127,
+        "train_return": 0.005235589573384025,
+        "test_return": -0.04120479734734142,
+        "stress_return": -0.07218447687001532,
+        "drawdown": -0.0586820021537946,
+        "trades": 46,
+        "win_rate": 0.41304347826086957,
+        "profit_factor": 0.49985449152370737,
         "curve": [
-          {
-            "date": "2026-03-09",
-            "equity": 1.0
-          },
           {
             "date": "2026-03-10",
             "equity": 1.0
@@ -2275,23 +2273,27 @@
           },
           {
             "date": "2026-12-15",
-            "equity": 0.9591637303843704
+            "equity": 0.9572957450937142
           },
           {
             "date": "2026-12-16",
-            "equity": 0.9591637303843704
+            "equity": 0.9564778609251897
           },
           {
             "date": "2026-12-17",
-            "equity": 0.9591637303843704
+            "equity": 0.956614174953277
           },
           {
             "date": "2026-12-18",
-            "equity": 0.9591637303843704
+            "equity": 0.9585225745964837
           },
           {
             "date": "2026-12-21",
-            "equity": 0.9591637303843704
+            "equity": 0.9596130868211831
+          },
+          {
+            "date": "2026-12-23",
+            "equity": 0.9587952026526586
           }
         ],
         "trade_log": [
@@ -2399,6 +2401,13 @@
             "exit_date": "2026-11-17",
             "return": -0.23333193706523425,
             "symbol": "LCID"
+          },
+          {
+            "signal_date": "2026-12-14",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-23",
+            "return": -0.00995024875621886,
+            "symbol": "NIO"
           },
           {
             "signal_date": "2026-04-15",
@@ -2615,813 +2624,813 @@
       },
       {
         "name": "pullback",
-        "train_return": 0.0875344564734695,
-        "test_return": -0.04441686240777105,
-        "stress_return": -0.1123731617692077,
-        "drawdown": -0.08822241186564928,
+        "train_return": 0.08619498700649582,
+        "test_return": -0.03951307707840698,
+        "stress_return": -0.1080930761765461,
+        "drawdown": -0.0891783078698194,
         "trades": 105,
-        "win_rate": 0.42857142857142855,
-        "profit_factor": 0.7098863214953514,
+        "win_rate": 0.4380952380952381,
+        "profit_factor": 0.744637275768343,
         "curve": [
           {
-            "date": "2026-03-09",
+            "date": "2026-03-10",
             "equity": 1.0
           },
           {
-            "date": "2026-03-10",
-            "equity": 0.9979960219180826
-          },
-          {
             "date": "2026-03-11",
-            "equity": 1.000132639461534
+            "equity": 1.0015340860122017
           },
           {
             "date": "2026-03-12",
-            "equity": 0.9988398740036062
+            "equity": 1.0011881569903627
           },
           {
             "date": "2026-03-13",
-            "equity": 0.9970273988499818
+            "equity": 1.0001503699248457
           },
           {
             "date": "2026-03-16",
-            "equity": 0.9986701556744669
+            "equity": 1.0017070505231214
           },
           {
             "date": "2026-03-17",
-            "equity": 1.000638492597896
+            "equity": 1.00367538744655
           },
           {
             "date": "2026-03-18",
-            "equity": 1.0041765405360252
+            "equity": 1.0072134353846796
           },
           {
             "date": "2026-03-19",
-            "equity": 1.0110294487788931
+            "equity": 1.0140663436275472
           },
           {
             "date": "2026-03-20",
-            "equity": 1.0058953238057569
+            "equity": 1.0089322186544112
           },
           {
             "date": "2026-03-23",
-            "equity": 1.004942835583288
+            "equity": 1.0079797304319422
           },
           {
             "date": "2026-03-24",
-            "equity": 1.0053760027230731
+            "equity": 1.0084128975717275
           },
           {
             "date": "2026-03-25",
-            "equity": 1.0050289895261864
+            "equity": 1.0080658843748407
           },
           {
             "date": "2026-03-26",
-            "equity": 1.0062351422347962
+            "equity": 1.0092720370834505
           },
           {
             "date": "2026-03-27",
-            "equity": 1.0059589794006452
+            "equity": 1.0089958742492995
           },
           {
             "date": "2026-03-30",
-            "equity": 1.0060497176874257
+            "equity": 1.00908661253608
           },
           {
             "date": "2026-03-31",
-            "equity": 1.0053089182518198
+            "equity": 1.008345813100474
           },
           {
             "date": "2026-04-01",
-            "equity": 1.0037306182481887
+            "equity": 1.0067675130968428
           },
           {
             "date": "2026-04-02",
-            "equity": 1.0102401920917303
+            "equity": 1.0132770869403847
           },
           {
             "date": "2026-04-06",
-            "equity": 1.0112755367898472
+            "equity": 1.0143124316385015
           },
           {
             "date": "2026-04-07",
-            "equity": 1.0112755367898472
+            "equity": 1.0143124316385015
           },
           {
             "date": "2026-04-08",
-            "equity": 1.011370007397026
+            "equity": 1.0144069022456803
           },
           {
             "date": "2026-04-09",
-            "equity": 1.0092953062913919
+            "equity": 1.0123322011400462
           },
           {
             "date": "2026-04-10",
-            "equity": 1.0083709707111883
+            "equity": 1.0114078655598426
           },
           {
             "date": "2026-04-13",
-            "equity": 1.0220659242868748
+            "equity": 1.0251028191355291
           },
           {
             "date": "2026-04-14",
-            "equity": 1.0234189990510176
+            "equity": 1.026455893899672
           },
           {
             "date": "2026-04-15",
-            "equity": 1.0317805281992585
+            "equity": 1.0348174230479128
           },
           {
             "date": "2026-04-16",
-            "equity": 1.0279020515480435
+            "equity": 1.0309389463966978
           },
           {
             "date": "2026-04-17",
-            "equity": 1.0291436328995358
+            "equity": 1.0321805277481901
           },
           {
             "date": "2026-04-20",
-            "equity": 1.038452450766283
+            "equity": 1.041489345614937
           },
           {
             "date": "2026-04-21",
-            "equity": 1.0310264193041219
+            "equity": 1.0339482924827683
           },
           {
             "date": "2026-04-22",
-            "equity": 1.0472998497981745
+            "equity": 1.050375911573374
           },
           {
             "date": "2026-04-23",
-            "equity": 1.0322224289933983
+            "equity": 1.0350980456482206
           },
           {
             "date": "2026-04-24",
-            "equity": 1.0296772594409813
+            "equity": 1.0325297478338917
           },
           {
             "date": "2026-04-27",
-            "equity": 1.030658270605776
+            "equity": 1.0335338872605986
           },
           {
             "date": "2026-04-28",
-            "equity": 1.0326432674731292
+            "equity": 1.0354957558660396
           },
           {
             "date": "2026-04-29",
-            "equity": 1.0328409884069627
+            "equity": 1.0356934767998733
           },
           {
             "date": "2026-04-30",
-            "equity": 1.034213932637967
+            "equity": 1.0370664210308773
           },
           {
             "date": "2026-05-01",
-            "equity": 1.0355792285032206
+            "equity": 1.038431716896131
           },
           {
             "date": "2026-05-04",
-            "equity": 1.0359293381316657
+            "equity": 1.038781826524576
           },
           {
             "date": "2026-05-05",
-            "equity": 1.035127310855848
+            "equity": 1.0379797992487585
           },
           {
             "date": "2026-05-06",
-            "equity": 1.0326714466567968
+            "equity": 1.0355239350497074
           },
           {
             "date": "2026-05-07",
-            "equity": 1.0310018781013208
+            "equity": 1.0338543664942312
           },
           {
             "date": "2026-05-08",
-            "equity": 1.0275036211947952
+            "equity": 1.030327726618622
           },
           {
             "date": "2026-05-11",
-            "equity": 1.0288389611759543
+            "equity": 1.0317576540986213
           },
           {
             "date": "2026-05-12",
-            "equity": 1.028037009760098
+            "equity": 1.0308678715719115
           },
           {
             "date": "2026-05-13",
-            "equity": 1.0263208751405635
+            "equity": 1.029165249406188
           },
           {
             "date": "2026-05-14",
-            "equity": 1.0269277075262466
+            "equity": 1.0298869378103472
           },
           {
             "date": "2026-05-15",
-            "equity": 1.0306917132210633
+            "equity": 1.0335495999404993
           },
           {
             "date": "2026-05-18",
-            "equity": 1.0246481164251098
+            "equity": 1.027386744532099
           },
           {
             "date": "2026-05-19",
-            "equity": 1.0230697883873563
+            "equity": 1.025752526012638
           },
           {
             "date": "2026-05-20",
-            "equity": 1.0233069946043627
+            "equity": 1.0261574033416347
           },
           {
             "date": "2026-05-21",
-            "equity": 1.032439856114416
+            "equity": 1.0353741003244001
           },
           {
             "date": "2026-05-22",
-            "equity": 1.0305260130644314
+            "equity": 1.0334462846956303
           },
           {
             "date": "2026-05-26",
-            "equity": 1.031166461631408
+            "equity": 1.034128650998963
           },
           {
             "date": "2026-05-27",
-            "equity": 1.0316833882772825
+            "equity": 1.0346455776448373
           },
           {
             "date": "2026-05-28",
-            "equity": 1.0392585035595034
+            "equity": 1.0422206929270583
           },
           {
             "date": "2026-05-29",
-            "equity": 1.0336365820391273
+            "equity": 1.036598771406682
           },
           {
             "date": "2026-06-01",
-            "equity": 1.0322035531217526
+            "equity": 1.0351657424893075
           },
           {
             "date": "2026-06-02",
-            "equity": 1.0305752613915102
+            "equity": 1.033537450759065
           },
           {
             "date": "2026-06-03",
-            "equity": 1.0226627245838624
+            "equity": 1.0256249139514173
           },
           {
             "date": "2026-06-04",
-            "equity": 1.0248324062980338
+            "equity": 1.0277346986763707
           },
           {
             "date": "2026-06-05",
-            "equity": 1.0103589332026337
+            "equity": 1.0129144106626313
           },
           {
             "date": "2026-06-08",
-            "equity": 1.0122075734702134
+            "equity": 1.0148299801860583
           },
           {
             "date": "2026-06-09",
-            "equity": 1.0140803937741873
+            "equity": 1.0165080974772371
           },
           {
             "date": "2026-06-10",
-            "equity": 1.0217833637621834
+            "equity": 1.0242293208590827
           },
           {
             "date": "2026-06-11",
-            "equity": 1.021894867240077
+            "equity": 1.0243104020138936
           },
           {
             "date": "2026-06-12",
-            "equity": 1.0187644367087565
+            "equity": 1.0211799714825731
           },
           {
             "date": "2026-06-15",
-            "equity": 1.0188994801732316
+            "equity": 1.0213150149470482
           },
           {
             "date": "2026-06-16",
-            "equity": 1.0188994801732316
+            "equity": 1.0213150149470482
           },
           {
             "date": "2026-06-17",
-            "equity": 1.019157874367756
+            "equity": 1.0215734091415725
           },
           {
             "date": "2026-06-18",
-            "equity": 1.0201172151268945
+            "equity": 1.022532749900711
           },
           {
             "date": "2026-06-22",
-            "equity": 1.0217742002444095
+            "equity": 1.024189735018226
           },
           {
             "date": "2026-06-23",
-            "equity": 1.0209853853294826
+            "equity": 1.023400920103299
           },
           {
             "date": "2026-06-24",
-            "equity": 1.023062155336653
+            "equity": 1.0254776901104696
           },
           {
             "date": "2026-06-25",
-            "equity": 1.0227607293486514
+            "equity": 1.0251762641224678
           },
           {
             "date": "2026-06-26",
-            "equity": 1.0236650073126565
+            "equity": 1.026080542086473
           },
           {
             "date": "2026-06-29",
-            "equity": 1.0255740409655212
+            "equity": 1.0279895757393378
           },
           {
             "date": "2026-06-30",
-            "equity": 1.0255740409655212
+            "equity": 1.0279895757393378
           },
           {
             "date": "2026-07-01",
-            "equity": 1.0254323937553567
+            "equity": 1.0278479285291733
           },
           {
             "date": "2026-07-02",
-            "equity": 1.026536130331383
+            "equity": 1.0289516651051995
           },
           {
             "date": "2026-07-06",
-            "equity": 1.0278945773722734
+            "equity": 1.03031011214609
           },
           {
             "date": "2026-07-07",
-            "equity": 1.026875741585545
+            "equity": 1.0292912763593616
           },
           {
             "date": "2026-07-08",
-            "equity": 1.025856907823059
+            "equity": 1.0282724425968757
           },
           {
             "date": "2026-07-09",
-            "equity": 1.0259129922491947
+            "equity": 1.0283285270230114
           },
           {
             "date": "2026-07-10",
-            "equity": 1.0263974175865198
+            "equity": 1.0288129523603364
           },
           {
             "date": "2026-07-13",
-            "equity": 1.0214299062847128
+            "equity": 1.0238454410585291
           },
           {
             "date": "2026-07-14",
-            "equity": 1.0208479037462002
+            "equity": 1.0232634385200168
           },
           {
             "date": "2026-07-15",
-            "equity": 1.0219540729852243
+            "equity": 1.024369607759041
           },
           {
             "date": "2026-07-16",
-            "equity": 1.013093971577522
+            "equity": 1.0155095063513384
           },
           {
             "date": "2026-07-17",
-            "equity": 1.0131539768480864
+            "equity": 1.015569511621903
           },
           {
             "date": "2026-07-20",
-            "equity": 1.0138552641463368
+            "equity": 1.0162707989201534
           },
           {
             "date": "2026-07-21",
-            "equity": 1.0151071146808133
+            "equity": 1.01752264945463
           },
           {
             "date": "2026-07-22",
-            "equity": 1.017697523318363
+            "equity": 1.0201130580921796
           },
           {
             "date": "2026-07-23",
-            "equity": 1.0193631984267566
+            "equity": 1.021778733200573
           },
           {
             "date": "2026-07-24",
-            "equity": 1.0194388053325338
+            "equity": 1.0218543401063502
           },
           {
             "date": "2026-07-27",
-            "equity": 1.018840170492815
+            "equity": 1.0212557052666313
           },
           {
             "date": "2026-07-28",
-            "equity": 1.0163990126910765
+            "equity": 1.0188145474648929
           },
           {
             "date": "2026-07-29",
-            "equity": 1.019816631285444
+            "equity": 1.0222321660592606
           },
           {
             "date": "2026-07-30",
-            "equity": 1.0217695528707023
+            "equity": 1.0241850876445189
           },
           {
             "date": "2026-07-31",
-            "equity": 1.0249430562669128
+            "equity": 1.0273585910407292
           },
           {
             "date": "2026-08-03",
-            "equity": 1.0215254376725451
+            "equity": 1.0239409724463617
           },
           {
             "date": "2026-08-04",
-            "equity": 1.0214196234482908
+            "equity": 1.0238351582221075
           },
           {
             "date": "2026-08-05",
-            "equity": 1.0196220763838102
+            "equity": 1.0220376111576268
           },
           {
             "date": "2026-08-06",
-            "equity": 1.0229616187740345
+            "equity": 1.025385327093793
           },
           {
             "date": "2026-08-07",
-            "equity": 1.0259615953719725
+            "equity": 1.0285946605495448
           },
           {
             "date": "2026-08-10",
-            "equity": 1.0238091232153346
+            "equity": 1.026409979675086
           },
           {
             "date": "2026-08-11",
-            "equity": 1.0206896257451392
+            "equity": 1.0233710039994426
           },
           {
             "date": "2026-08-12",
-            "equity": 1.0176330849983983
+            "equity": 1.0202580979965155
           },
           {
             "date": "2026-08-13",
-            "equity": 1.018801163230643
+            "equity": 1.021418124049305
           },
           {
             "date": "2026-08-14",
-            "equity": 1.019694532019342
+            "equity": 1.022311492838004
           },
           {
             "date": "2026-08-17",
-            "equity": 1.0122075152642187
+            "equity": 1.0147744466816664
           },
           {
             "date": "2026-08-18",
-            "equity": 1.0122154128189433
+            "equity": 1.0147103740754853
           },
           {
             "date": "2026-08-19",
-            "equity": 1.0270705619635423
+            "equity": 1.0296055067275451
           },
           {
             "date": "2026-08-20",
-            "equity": 1.0253923812836696
+            "equity": 1.0278473592234056
           },
           {
             "date": "2026-08-21",
-            "equity": 1.029164213452987
+            "equity": 1.0317391415337958
           },
           {
             "date": "2026-08-24",
-            "equity": 1.0243692663186075
+            "equity": 1.0268882177558882
           },
           {
             "date": "2026-08-25",
-            "equity": 1.0249831257551336
+            "equity": 1.0274451420771036
           },
           {
             "date": "2026-08-26",
-            "equity": 1.0233138283891774
+            "equity": 1.0257439739792071
           },
           {
             "date": "2026-08-27",
-            "equity": 1.0240134480143301
+            "equity": 1.0265551413561156
           },
           {
             "date": "2026-08-28",
-            "equity": 1.019092652117818
+            "equity": 1.0215227977078476
           },
           {
             "date": "2026-08-31",
-            "equity": 1.0239664192165208
+            "equity": 1.0264603064603957
           },
           {
             "date": "2026-09-01",
-            "equity": 1.021022517944487
+            "equity": 1.0234446958515315
           },
           {
             "date": "2026-09-02",
-            "equity": 1.022102085189338
+            "equity": 1.0245242630963824
           },
           {
             "date": "2026-09-03",
-            "equity": 1.018697966839893
+            "equity": 1.0211201447469376
           },
           {
             "date": "2026-09-04",
-            "equity": 1.0199028462773367
+            "equity": 1.0223250241843813
           },
           {
             "date": "2026-09-08",
-            "equity": 1.0202691801940917
+            "equity": 1.0226913581011363
           },
           {
             "date": "2026-09-09",
-            "equity": 1.0167847501739329
+            "equity": 1.0192069280809775
           },
           {
             "date": "2026-09-10",
-            "equity": 1.0165086701927148
+            "equity": 1.0189308480997594
           },
           {
             "date": "2026-09-11",
-            "equity": 1.0148200867510486
+            "equity": 1.017242264658093
           },
           {
             "date": "2026-09-14",
-            "equity": 1.0141609860094627
+            "equity": 1.016583163916507
           },
           {
             "date": "2026-09-15",
-            "equity": 1.0135018852678765
+            "equity": 1.0159240631749211
           },
           {
             "date": "2026-09-16",
-            "equity": 1.0132821824016478
+            "equity": 1.0157043603086922
           },
           {
             "date": "2026-09-17",
-            "equity": 1.017951535582496
+            "equity": 1.0203737134895405
           },
           {
             "date": "2026-09-18",
-            "equity": 1.0160610624675304
+            "equity": 1.0184832403745747
           },
           {
             "date": "2026-09-21",
-            "equity": 1.019224958986188
+            "equity": 1.0216471368932325
           },
           {
             "date": "2026-09-22",
-            "equity": 1.0199283794035194
+            "equity": 1.0223505573105638
           },
           {
             "date": "2026-09-23",
-            "equity": 1.016700778920255
+            "equity": 1.0191229568272995
           },
           {
             "date": "2026-09-24",
-            "equity": 1.016540660993085
+            "equity": 1.0189628389001293
           },
           {
             "date": "2026-09-25",
-            "equity": 1.0149326914915164
+            "equity": 1.017354869398561
           },
           {
             "date": "2026-09-28",
-            "equity": 1.0138754155531884
+            "equity": 1.0162975934602327
           },
           {
             "date": "2026-09-29",
-            "equity": 1.0163086069298932
+            "equity": 1.0187307848369378
           },
           {
             "date": "2026-09-30",
-            "equity": 1.010102026174987
+            "equity": 1.0125242040820315
           },
           {
             "date": "2026-10-01",
-            "equity": 1.0095780809255317
+            "equity": 1.0120002588325763
           },
           {
             "date": "2026-10-02",
-            "equity": 1.0107612473927015
+            "equity": 1.0131834252997458
           },
           {
             "date": "2026-10-05",
-            "equity": 1.0114209935116376
+            "equity": 1.0138431714186822
           },
           {
             "date": "2026-10-06",
-            "equity": 1.0104163543331648
+            "equity": 1.0128385322402094
           },
           {
             "date": "2026-10-07",
-            "equity": 1.0101050273468617
+            "equity": 1.0125272052539063
           },
           {
             "date": "2026-10-08",
-            "equity": 1.0106369266547255
+            "equity": 1.01305910456177
           },
           {
             "date": "2026-10-09",
-            "equity": 1.01596652122566
+            "equity": 1.0183886991327045
           },
           {
             "date": "2026-10-12",
-            "equity": 1.0131308947152895
+            "equity": 1.0155530726223339
           },
           {
             "date": "2026-10-13",
-            "equity": 1.0103022892232123
+            "equity": 1.0127244671302569
           },
           {
             "date": "2026-10-14",
-            "equity": 1.0083698704768351
+            "equity": 1.0107920483838795
           },
           {
             "date": "2026-10-15",
-            "equity": 1.0089964705709729
+            "equity": 1.0114186484780174
           },
           {
             "date": "2026-10-16",
-            "equity": 1.0083538169687007
+            "equity": 1.0107759948757453
           },
           {
             "date": "2026-10-19",
-            "equity": 1.0074538626448077
+            "equity": 1.0098760405518523
           },
           {
             "date": "2026-10-20",
-            "equity": 1.01087263519507
+            "equity": 1.0132948131021147
           },
           {
             "date": "2026-10-21",
-            "equity": 1.0090766473309376
+            "equity": 1.011498825237982
           },
           {
             "date": "2026-10-22",
-            "equity": 1.009483109429254
+            "equity": 1.0119052873362984
           },
           {
             "date": "2026-10-23",
-            "equity": 1.0081194608224733
+            "equity": 1.0105416387295179
           },
           {
             "date": "2026-10-26",
-            "equity": 1.0076529968537453
+            "equity": 1.0100751747607897
           },
           {
             "date": "2026-10-27",
-            "equity": 1.0084693115793641
+            "equity": 1.0108914894864087
           },
           {
             "date": "2026-10-28",
-            "equity": 1.0098845497209743
+            "equity": 1.0123067276280187
           },
           {
             "date": "2026-10-29",
-            "equity": 1.0053139495521364
+            "equity": 1.0077361274591807
           },
           {
             "date": "2026-10-30",
-            "equity": 1.0070772680659787
+            "equity": 1.0094994459730233
           },
           {
             "date": "2026-11-02",
-            "equity": 0.9967679001687141
+            "equity": 0.9991900780757587
           },
           {
             "date": "2026-11-03",
-            "equity": 1.0008923185725107
+            "equity": 1.003314496479555
           },
           {
             "date": "2026-11-04",
-            "equity": 1.0015570206716573
+            "equity": 1.0039791985787019
           },
           {
             "date": "2026-11-05",
-            "equity": 0.9989183048318014
+            "equity": 1.001340482738846
           },
           {
             "date": "2026-11-06",
-            "equity": 0.9995085439883785
+            "equity": 1.001930721895423
           },
           {
             "date": "2026-11-09",
-            "equity": 0.9995085439883785
+            "equity": 1.001930721895423
           },
           {
             "date": "2026-11-10",
-            "equity": 0.9994057843671784
+            "equity": 1.001827962274223
           },
           {
             "date": "2026-11-11",
-            "equity": 1.0000453242948892
+            "equity": 1.0024675022019336
           },
           {
             "date": "2026-11-12",
-            "equity": 0.9952991264638409
+            "equity": 0.9977213043708854
           },
           {
             "date": "2026-11-13",
-            "equity": 0.9886960588591452
+            "equity": 0.9911182367661898
           },
           {
             "date": "2026-11-16",
-            "equity": 0.9834782243773458
+            "equity": 0.9859004022843902
           },
           {
             "date": "2026-11-17",
-            "equity": 0.9796311865244495
+            "equity": 0.9820533644314939
           },
           {
             "date": "2026-11-18",
-            "equity": 0.9715304874237622
+            "equity": 0.9739526653308067
           },
           {
             "date": "2026-11-19",
-            "equity": 0.967268155296268
+            "equity": 0.9696903332033124
           },
           {
             "date": "2026-11-20",
-            "equity": 0.966751216534928
+            "equity": 0.9691733944419725
           },
           {
             "date": "2026-11-23",
-            "equity": 0.966751216534928
+            "equity": 0.9691733944419725
           },
           {
             "date": "2026-11-24",
-            "equity": 0.966751216534928
+            "equity": 0.9691733944419725
           },
           {
             "date": "2026-11-25",
-            "equity": 0.966751216534928
+            "equity": 0.9691733944419725
           },
           {
             "date": "2026-11-27",
-            "equity": 0.966751216534928
+            "equity": 0.9691733944419725
           },
           {
             "date": "2026-11-30",
-            "equity": 0.966751216534928
+            "equity": 0.9691733944419725
           },
           {
             "date": "2026-12-01",
-            "equity": 0.966751216534928
+            "equity": 0.9691733944419725
           },
           {
             "date": "2026-12-02",
-            "equity": 0.966751216534928
+            "equity": 0.9691733944419725
           },
           {
             "date": "2026-12-03",
-            "equity": 0.966751216534928
+            "equity": 0.9691733944419725
           },
           {
             "date": "2026-12-04",
-            "equity": 0.9655662810222417
+            "equity": 0.9678438512648913
           },
           {
             "date": "2026-12-07",
-            "equity": 0.9610808990632329
+            "equity": 0.9632259122893913
           },
           {
             "date": "2026-12-08",
-            "equity": 0.9602503142605676
+            "equity": 0.9623832768619225
           },
           {
             "date": "2026-12-09",
-            "equity": 0.9597957991530061
+            "equity": 0.961964913628771
           },
           {
             "date": "2026-12-10",
-            "equity": 0.9549045311024473
+            "equity": 0.956989291204589
           },
           {
             "date": "2026-12-11",
-            "equity": 0.9551585967870189
+            "equity": 0.9572554075139638
           },
           {
             "date": "2026-12-14",
-            "equity": 0.9555831375922289
+            "equity": 0.9576799483191739
           },
           {
             "date": "2026-12-15",
-            "equity": 0.9555831375922289
+            "equity": 0.9567051651520414
           },
           {
             "date": "2026-12-16",
-            "equity": 0.9555831375922289
+            "equity": 0.9575949898856095
           },
           {
             "date": "2026-12-17",
-            "equity": 0.9555831375922289
+            "equity": 0.960042010554809
           },
           {
             "date": "2026-12-18",
-            "equity": 0.9555831375922289
+            "equity": 0.9614879757468572
           },
           {
             "date": "2026-12-21",
-            "equity": 0.9555831375922289
+            "equity": 0.9614879757468572
+          },
+          {
+            "date": "2026-12-23",
+            "equity": 0.960486922921593
           }
         ],
         "trade_log": [
@@ -3685,6 +3694,13 @@
             "symbol": "LCID"
           },
           {
+            "signal_date": "2026-12-14",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-23",
+            "return": 0.09085480652476585,
+            "symbol": "LCID"
+          },
+          {
             "signal_date": "2026-07-16",
             "entry_date": "2026-07-17",
             "exit_date": "2026-07-24",
@@ -3704,13 +3720,6 @@
             "exit_date": "2026-10-02",
             "return": -0.0743913630238171,
             "symbol": "BNGO"
-          },
-          {
-            "signal_date": "2026-03-09",
-            "entry_date": "2026-03-10",
-            "exit_date": "2026-03-17",
-            "return": -0.08199616091366613,
-            "symbol": "BBAI"
           },
           {
             "signal_date": "2026-04-20",
