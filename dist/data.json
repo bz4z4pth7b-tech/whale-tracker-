@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-28T07:01:22.189566+00:00",
+  "updated_at": "2026-12-28T19:15:29.600106+00:00",
   "market_as_of": "2026-12-24",
-  "market_fetched_at": "2026-12-28T07:01:22.189566+00:00",
+  "market_fetched_at": "2026-12-28T19:15:29.600106+00:00",
   "market_status": "partial",
   "whale_fetched_at": null,
-  "whale_checked_at": "2026-12-28T07:01:22.189566+00:00",
+  "whale_checked_at": "2026-12-28T19:15:29.600106+00:00",
   "whale_status": "unavailable",
   "managers": [
     {
@@ -493,13 +493,13 @@
   "whales": [],
   "research": {
     "status": "historical_research",
-    "split_date": "2026-03-11",
+    "split_date": "2026-03-12",
     "selection": "Highest training return; never selected on test returns",
     "selected": "pullback",
     "strategies": [
       {
         "name": "breakout",
-        "train_return": 0.05680007205797638,
+        "train_return": 0.05518975988065414,
         "test_return": -0.04066854956664937,
         "stress_return": -0.056372856112374026,
         "drawdown": -0.04735486818577728,
@@ -507,10 +507,6 @@
         "win_rate": 0.2916666666666667,
         "profit_factor": 0.33270874574766574,
         "curve": [
-          {
-            "date": "2026-03-11",
-            "equity": 1.0
-          },
           {
             "date": "2026-03-12",
             "equity": 1.0
@@ -1486,7 +1482,7 @@
       },
       {
         "name": "momentum",
-        "train_return": 0.0051565655124152215,
+        "train_return": 0.0035327853778626414,
         "test_return": -0.04120479734734142,
         "stress_return": -0.07218447687001532,
         "drawdown": -0.0586820021537946,
@@ -1494,10 +1490,6 @@
         "win_rate": 0.41304347826086957,
         "profit_factor": 0.49985449152370737,
         "curve": [
-          {
-            "date": "2026-03-11",
-            "equity": 1.0
-          },
           {
             "date": "2026-03-12",
             "equity": 1.0
@@ -2627,7 +2619,7 @@
       },
       {
         "name": "pullback",
-        "train_return": 0.0870742840665035,
+        "train_return": 0.08688006757103717,
         "test_return": -0.04544755654664584,
         "stress_return": -0.11267320886683165,
         "drawdown": -0.08829116790875824,
@@ -2635,10 +2627,6 @@
         "win_rate": 0.42857142857142855,
         "profit_factor": 0.7092528207630786,
         "curve": [
-          {
-            "date": "2026-03-11",
-            "equity": 1.0
-          },
           {
             "date": "2026-03-12",
             "equity": 1.0
