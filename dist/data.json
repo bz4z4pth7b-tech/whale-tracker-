@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-30T22:15:18.825998+00:00",
-  "market_as_of": "2026-12-29",
-  "market_fetched_at": "2026-12-30T22:15:18.825998+00:00",
+  "updated_at": "2026-12-31T06:55:35.098093+00:00",
+  "market_as_of": "2026-12-30",
+  "market_fetched_at": "2026-12-31T06:55:35.098093+00:00",
   "market_status": "partial",
   "whale_fetched_at": null,
-  "whale_checked_at": "2026-12-30T22:15:18.825998+00:00",
+  "whale_checked_at": "2026-12-31T06:55:35.098093+00:00",
   "whale_status": "unavailable",
   "managers": [
     {
@@ -59,182 +59,15 @@
   "universe_count": 30,
   "screen": [
     {
-      "symbol": "GPRO",
-      "date": "2026-12-29",
-      "price": 0.7789999842643738,
-      "volume": 115854200,
-      "daily_dollar_volume": 90250419.97696161,
-      "change": -0.1305804015410461,
-      "relative_volume": 3.184510618109382,
-      "dollar_volume": 27043126.28795892,
-      "momentum": 0.6128363721109256,
-      "signals": [
-        "momentum"
-      ],
-      "eligible": true,
-      "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/GPRO/history/"
-    },
-    {
-      "symbol": "RXRX",
-      "date": "2026-12-29",
-      "price": 3.0299999713897705,
-      "volume": 27541600,
-      "daily_dollar_volume": 83451047.2120285,
-      "change": 0.059440588297031915,
-      "relative_volume": 1.4152441822403854,
-      "dollar_volume": 59679142.28444219,
-      "momentum": -0.04416406988477084,
-      "signals": [],
-      "eligible": true,
-      "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/RXRX/history/"
-    },
-    {
-      "symbol": "SOUN",
-      "date": "2026-12-29",
-      "price": 2.680000066757202,
-      "volume": 23952700,
-      "daily_dollar_volume": 64193237.599015236,
-      "change": 0.05098043798896268,
-      "relative_volume": 1.4009827414872842,
-      "dollar_volume": 46992247.622751,
-      "momentum": -0.053003484449716476,
-      "signals": [],
-      "eligible": true,
-      "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/SOUN/history/"
-    },
-    {
-      "symbol": "BBAI",
-      "date": "2026-12-29",
-      "price": 1.7000000476837158,
-      "volume": 31435700,
-      "daily_dollar_volume": 53440691.498970985,
-      "change": 0.03030307408973054,
-      "relative_volume": 1.3833922257596551,
-      "dollar_volume": 40101139.81431663,
-      "momentum": -0.055555504045367354,
-      "signals": [],
-      "eligible": true,
-      "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/BBAI/history/"
-    },
-    {
-      "symbol": "SNDL",
-      "date": "2026-12-29",
-      "price": 1.2400000095367432,
-      "volume": 1989200,
-      "daily_dollar_volume": 2466608.0189704895,
-      "change": 0.042016764631988,
-      "relative_volume": 1.3508356139266724,
-      "dollar_volume": 1910514.473786354,
-      "momentum": 0.008130073421291018,
-      "signals": [],
-      "eligible": true,
-      "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/SNDL/history/"
-    },
-    {
-      "symbol": "KOS",
-      "date": "2026-12-29",
-      "price": 1.600000023841858,
-      "volume": 23711300,
-      "daily_dollar_volume": 37938080.565321445,
-      "change": -0.006211174145593357,
-      "relative_volume": 1.3170800530802487,
-      "dollar_volume": 28323570.25029838,
-      "momentum": 0.08108108325802199,
-      "signals": [],
-      "eligible": true,
-      "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/KOS/history/"
-    },
-    {
-      "symbol": "NIO",
-      "date": "2026-12-29",
-      "price": 2.5299999713897705,
-      "volume": 61295900,
-      "daily_dollar_volume": 155078625.24631023,
-      "change": -0.003937004178520276,
-      "relative_volume": 1.0940651030127624,
-      "dollar_volume": 144729767.54163027,
-      "momentum": -0.08000001040371985,
-      "signals": [],
-      "eligible": true,
-      "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/NIO/history/"
-    },
-    {
-      "symbol": "OPEN",
-      "date": "2026-12-29",
-      "price": 1.149999976158142,
-      "volume": 46668000,
-      "daily_dollar_volume": 53668198.887348175,
-      "change": 0.0,
-      "relative_volume": 1.0644001066042277,
-      "dollar_volume": 47367368.274240196,
-      "momentum": 0.0,
-      "signals": [],
-      "eligible": true,
-      "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/OPEN/history/"
-    },
-    {
-      "symbol": "PLUG",
-      "date": "2026-12-29",
-      "price": 1.0700000524520874,
-      "volume": 61346500,
-      "daily_dollar_volume": 65640758.21775198,
-      "change": -0.009259250061012025,
-      "relative_volume": 1.0440771197485221,
-      "dollar_volume": 65416314.82220888,
-      "momentum": -0.04464281437804518,
-      "signals": [],
-      "eligible": true,
-      "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/PLUG/history/"
-    },
-    {
-      "symbol": "JOBY",
-      "date": "2026-12-29",
-      "price": 3.4100000858306885,
-      "volume": 22795900,
-      "daily_dollar_volume": 77734020.95658779,
-      "change": -0.03399430213361665,
-      "relative_volume": 1.0256199142823463,
-      "dollar_volume": 82216285.59405923,
-      "momentum": -0.10732980486312749,
-      "signals": [],
-      "eligible": true,
-      "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/JOBY/history/"
-    },
-    {
-      "symbol": "TLRY",
-      "date": "2026-12-29",
-      "price": 1.7200000286102295,
-      "volume": 4652800,
-      "daily_dollar_volume": 8002816.133117676,
-      "change": 0.0,
-      "relative_volume": 0.9732272561362703,
-      "dollar_volume": 9049378.348687887,
-      "momentum": -0.04444440323629384,
-      "signals": [],
-      "eligible": true,
-      "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/TLRY/history/"
-    },
-    {
       "symbol": "ACHR",
-      "date": "2026-12-29",
-      "price": 2.859999895095825,
-      "volume": 21670200,
-      "daily_dollar_volume": 61976769.72670555,
-      "change": 0.00704224701794165,
-      "relative_volume": 0.9473895440112374,
-      "dollar_volume": 70549494.07081962,
-      "momentum": -0.043478299005443644,
+      "date": "2026-12-30",
+      "price": 2.7300000190734863,
+      "volume": 30392500,
+      "daily_dollar_volume": 82971525.57969093,
+      "change": -0.04545450377297411,
+      "relative_volume": 1.3381574660314721,
+      "dollar_volume": 69502815.65213323,
+      "momentum": -0.05536334948887267,
       "signals": [],
       "eligible": true,
       "exclusions": [],
@@ -242,93 +75,258 @@
     },
     {
       "symbol": "GRAB",
-      "date": "2026-12-29",
-      "price": 2.6700000762939453,
-      "volume": 55418600,
-      "daily_dollar_volume": 147967666.22810364,
-      "change": -0.014760133317333168,
-      "relative_volume": 0.830585751602425,
-      "dollar_volume": 184612376.27613902,
-      "momentum": -0.00743493698925024,
+      "date": "2026-12-30",
+      "price": 2.609999895095825,
+      "volume": 81403800,
+      "daily_dollar_volume": 212463909.46040154,
+      "change": -0.02247197733469819,
+      "relative_volume": 1.2988898919091634,
+      "dollar_volume": 172501513.4031391,
+      "momentum": -0.03690042127066717,
       "signals": [],
       "eligible": true,
       "exclusions": [],
       "source": "https://finance.yahoo.com/quote/GRAB/history/"
     },
     {
+      "symbol": "SOUN",
+      "date": "2026-12-30",
+      "price": 2.549999952316284,
+      "volume": 22467100,
+      "daily_dollar_volume": 57291103.92868519,
+      "change": -0.048507504180109184,
+      "relative_volume": 1.2917449316758687,
+      "dollar_volume": 47649603.32150936,
+      "momentum": -0.01923075159625831,
+      "signals": [],
+      "eligible": true,
+      "exclusions": [],
+      "source": "https://finance.yahoo.com/quote/SOUN/history/"
+    },
+    {
+      "symbol": "KOS",
+      "date": "2026-12-30",
+      "price": 1.559999942779541,
+      "volume": 23385400,
+      "daily_dollar_volume": 36481222.66187668,
+      "change": -0.025000050291418274,
+      "relative_volume": 1.253609392501684,
+      "dollar_volume": 29317946.64800644,
+      "momentum": -0.08771935205918358,
+      "signals": [],
+      "eligible": true,
+      "exclusions": [],
+      "source": "https://finance.yahoo.com/quote/KOS/history/"
+    },
+    {
+      "symbol": "BBAI",
+      "date": "2026-12-30",
+      "price": 1.5800000429153442,
+      "volume": 27542900,
+      "daily_dollar_volume": 43517783.182013035,
+      "change": -0.07058823611909537,
+      "relative_volume": 1.2093368184091386,
+      "dollar_volume": 39869573.34000766,
+      "momentum": -0.048192726093168936,
+      "signals": [],
+      "eligible": true,
+      "exclusions": [],
+      "source": "https://finance.yahoo.com/quote/BBAI/history/"
+    },
+    {
       "symbol": "LCID",
-      "date": "2026-12-29",
-      "price": 2.819999933242798,
-      "volume": 9367700,
-      "daily_dollar_volume": 26416913.374638557,
-      "change": -0.013986001160915085,
-      "relative_volume": 0.7689264317075754,
-      "dollar_volume": 34171674.27202225,
-      "momentum": -0.09615383439750558,
-      "signals": [
-        "pullback"
-      ],
+      "date": "2026-12-30",
+      "price": 2.690000057220459,
+      "volume": 13895100,
+      "daily_dollar_volume": 37377819.795084,
+      "change": -0.04609924790772901,
+      "relative_volume": 1.1526736111399152,
+      "dollar_volume": 33852021.190754175,
+      "momentum": -0.12091499754179535,
+      "signals": [],
       "eligible": true,
       "exclusions": [],
       "source": "https://finance.yahoo.com/quote/LCID/history/"
     },
     {
-      "symbol": "MARA",
-      "date": "2026-12-29",
-      "price": 4.739999771118164,
-      "volume": 22931000,
-      "daily_dollar_volume": 108692934.75151062,
-      "change": -0.04242425176540532,
-      "relative_volume": 0.6529781681870837,
-      "dollar_volume": 178454874.83496428,
-      "momentum": 0.03719903568296479,
+      "symbol": "TLRY",
+      "date": "2026-12-30",
+      "price": 1.7699999809265137,
+      "volume": 5255600,
+      "daily_dollar_volume": 9302411.899757385,
+      "change": 0.029069739235228154,
+      "relative_volume": 1.111724552240858,
+      "dollar_volume": 8894669.438978434,
+      "momentum": 0.01724136277318622,
       "signals": [],
       "eligible": true,
       "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/MARA/history/"
+      "source": "https://finance.yahoo.com/quote/TLRY/history/"
+    },
+    {
+      "symbol": "OPEN",
+      "date": "2026-12-30",
+      "price": 1.1399999856948853,
+      "volume": 47807600,
+      "daily_dollar_volume": 54500663.316106796,
+      "change": -0.008695644061371466,
+      "relative_volume": 1.0783604309147012,
+      "dollar_volume": 47902267.81395882,
+      "momentum": 0.017857125751218117,
+      "signals": [
+        "pullback"
+      ],
+      "eligible": true,
+      "exclusions": [],
+      "source": "https://finance.yahoo.com/quote/OPEN/history/"
+    },
+    {
+      "symbol": "PLUG",
+      "date": "2026-12-30",
+      "price": 1.059999942779541,
+      "volume": 62149000,
+      "daily_dollar_volume": 65877936.443805695,
+      "change": -0.009345896432088385,
+      "relative_volume": 1.0758378340950008,
+      "dollar_volume": 64277312.597712874,
+      "momentum": -0.0275230180553947,
+      "signals": [],
+      "eligible": true,
+      "exclusions": [],
+      "source": "https://finance.yahoo.com/quote/PLUG/history/"
+    },
+    {
+      "symbol": "RIG",
+      "date": "2026-12-30",
+      "price": 4.639999866485596,
+      "volume": 55167100,
+      "daily_dollar_volume": 255975336.6343975,
+      "change": -0.03131526024259168,
+      "relative_volume": 1.0281412792934097,
+      "dollar_volume": 256730921.57242537,
+      "momentum": -0.04722793110437251,
+      "signals": [],
+      "eligible": true,
+      "exclusions": [],
+      "source": "https://finance.yahoo.com/quote/RIG/history/"
+    },
+    {
+      "symbol": "GPRO",
+      "date": "2026-12-30",
+      "price": 0.753000020980835,
+      "volume": 41510400,
+      "daily_dollar_volume": 31257332.07092285,
+      "change": -0.03337607677629306,
+      "relative_volume": 0.9900236580222685,
+      "dollar_volume": 31425791.2323758,
+      "momentum": 0.6089744218381232,
+      "signals": [
+        "pullback"
+      ],
+      "eligible": true,
+      "exclusions": [],
+      "source": "https://finance.yahoo.com/quote/GPRO/history/"
+    },
+    {
+      "symbol": "JOBY",
+      "date": "2026-12-30",
+      "price": 3.309999942779541,
+      "volume": 21008600,
+      "daily_dollar_volume": 69538464.79787827,
+      "change": -0.029325554408831334,
+      "relative_volume": 0.950960053847571,
+      "dollar_volume": 80980441.3661933,
+      "momentum": -0.07282913034317251,
+      "signals": [],
+      "eligible": true,
+      "exclusions": [],
+      "source": "https://finance.yahoo.com/quote/JOBY/history/"
     },
     {
       "symbol": "CLOV",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "price": 3.930000066757202,
-      "volume": 1682400,
-      "daily_dollar_volume": 6611832.112312317,
-      "change": -0.008827200042813121,
-      "relative_volume": 0.46585424610195963,
-      "dollar_volume": 14441488.534433842,
-      "momentum": -0.0839160602090836,
+      "volume": 3171300,
+      "daily_dollar_volume": 12463209.211707115,
+      "change": 0.0,
+      "relative_volume": 0.9084333656549569,
+      "dollar_volume": 13987458.307244778,
+      "momentum": -0.032019674348403804,
       "signals": [],
       "eligible": true,
       "exclusions": [],
       "source": "https://finance.yahoo.com/quote/CLOV/history/"
     },
     {
-      "symbol": "RIG",
-      "date": "2026-12-29",
-      "price": 4.789999961853027,
-      "volume": 28804200,
-      "daily_dollar_volume": 137972116.90120697,
-      "change": -0.018442653786331253,
-      "relative_volume": 0.43794388567438997,
-      "dollar_volume": 318689327.09323645,
-      "momentum": -0.028397539829686957,
-      "signals": [
-        "pullback"
-      ],
+      "symbol": "SNDL",
+      "date": "2026-12-30",
+      "price": 1.2350000143051147,
+      "volume": 1240500,
+      "daily_dollar_volume": 1532017.5177454948,
+      "change": -0.004032254188043427,
+      "relative_volume": 0.8096122280489357,
+      "dollar_volume": 1979696.4741653204,
+      "momentum": -0.004032254188043427,
+      "signals": [],
       "eligible": true,
       "exclusions": [],
-      "source": "https://finance.yahoo.com/quote/RIG/history/"
+      "source": "https://finance.yahoo.com/quote/SNDL/history/"
+    },
+    {
+      "symbol": "NIO",
+      "date": "2026-12-30",
+      "price": 2.5,
+      "volume": 43165900,
+      "daily_dollar_volume": 107914750.0,
+      "change": -0.011857696335581758,
+      "relative_volume": 0.7700125047494858,
+      "dollar_volume": 143721449.6858847,
+      "momentum": -0.09090909090909094,
+      "signals": [],
+      "eligible": true,
+      "exclusions": [],
+      "source": "https://finance.yahoo.com/quote/NIO/history/"
+    },
+    {
+      "symbol": "RXRX",
+      "date": "2026-12-30",
+      "price": 2.930000066757202,
+      "volume": 14635900,
+      "daily_dollar_volume": 42883187.977051735,
+      "change": -0.033003269167260596,
+      "relative_volume": 0.769002008687323,
+      "dollar_volume": 58363217.91391492,
+      "momentum": -0.010135125338900708,
+      "signals": [],
+      "eligible": true,
+      "exclusions": [],
+      "source": "https://finance.yahoo.com/quote/RXRX/history/"
+    },
+    {
+      "symbol": "MARA",
+      "date": "2026-12-30",
+      "price": 4.46999979019165,
+      "volume": 23844900,
+      "daily_dollar_volume": 106586697.99714088,
+      "change": -0.05696202404305617,
+      "relative_volume": 0.6923640447702558,
+      "dollar_volume": 173363426.0073352,
+      "momentum": -0.017582504876838767,
+      "signals": [],
+      "eligible": true,
+      "exclusions": [],
+      "source": "https://finance.yahoo.com/quote/MARA/history/"
     },
     {
       "symbol": "CGC",
-      "date": "2026-12-29",
-      "price": 0.38600000739097595,
-      "volume": 3245400,
-      "daily_dollar_volume": 1252724.4239866734,
-      "change": -0.03740644876189181,
-      "relative_volume": 1.5369679289245866,
-      "dollar_volume": 922765.9759290516,
-      "momentum": -0.06763284259082958,
+      "date": "2026-12-30",
+      "price": 0.36000001430511475,
+      "volume": 5530700,
+      "daily_dollar_volume": 1991052.0791172981,
+      "change": -0.06735749375135647,
+      "relative_volume": 2.550343307464228,
+      "dollar_volume": 936790.5558238924,
+      "momentum": -0.1022443378745087,
       "signals": [],
       "eligible": false,
       "exclusions": [
@@ -337,117 +335,15 @@
       "source": "https://finance.yahoo.com/quote/CGC/history/"
     },
     {
-      "symbol": "FCEL",
-      "date": "2026-12-29",
-      "price": 6.090000152587891,
-      "volume": 8682600,
-      "daily_dollar_volume": 52877035.32485962,
-      "change": -0.016155073296957645,
-      "relative_volume": 1.1468143166214506,
-      "dollar_volume": 62531485.766801834,
-      "momentum": -0.1096491203609462,
-      "signals": [],
-      "eligible": false,
-      "exclusions": [
-        "Outside $0.25\u2013$5 band"
-      ],
-      "source": "https://finance.yahoo.com/quote/FCEL/history/"
-    },
-    {
-      "symbol": "DNA",
-      "date": "2026-12-29",
-      "price": 7.190000057220459,
-      "volume": 1682900,
-      "daily_dollar_volume": 12100051.09629631,
-      "change": 0.07313436744844704,
-      "relative_volume": 1.0171161261468167,
-      "dollar_volume": 11792954.387335777,
-      "momentum": -0.057667110173129976,
-      "signals": [],
-      "eligible": false,
-      "exclusions": [
-        "Outside $0.25\u2013$5 band"
-      ],
-      "source": "https://finance.yahoo.com/quote/DNA/history/"
-    },
-    {
-      "symbol": "SOFI",
-      "date": "2026-12-29",
-      "price": 12.779999732971191,
-      "volume": 41310900,
-      "daily_dollar_volume": 527953290.9687996,
-      "change": -0.02813687424277167,
-      "relative_volume": 0.766481711293169,
-      "dollar_volume": 698290336.4176512,
-      "momentum": -0.021439561841432586,
-      "signals": [],
-      "eligible": false,
-      "exclusions": [
-        "Outside $0.25\u2013$5 band"
-      ],
-      "source": "https://finance.yahoo.com/quote/SOFI/history/"
-    },
-    {
-      "symbol": "HIMS",
-      "date": "2026-12-29",
-      "price": 12.600000381469727,
-      "volume": 7723700,
-      "daily_dollar_volume": 97318622.94635773,
-      "change": -0.017926698644117445,
-      "relative_volume": 0.741967153901723,
-      "dollar_volume": 141262431.11331463,
-      "momentum": -0.06666663840964993,
-      "signals": [],
-      "eligible": false,
-      "exclusions": [
-        "Outside $0.25\u2013$5 band"
-      ],
-      "source": "https://finance.yahoo.com/quote/HIMS/history/"
-    },
-    {
-      "symbol": "RIVN",
-      "date": "2026-12-29",
-      "price": 12.800000190734863,
-      "volume": 23959000,
-      "daily_dollar_volume": 306675204.5698166,
-      "change": 0.007081050536409839,
-      "relative_volume": 0.7321282659142176,
-      "dollar_volume": 397544811.4261246,
-      "momentum": -0.07647903984122495,
-      "signals": [],
-      "eligible": false,
-      "exclusions": [
-        "Outside $0.25\u2013$5 band"
-      ],
-      "source": "https://finance.yahoo.com/quote/RIVN/history/"
-    },
-    {
-      "symbol": "RIOT",
-      "date": "2026-12-29",
-      "price": 17.809999465942383,
-      "volume": 8136100,
-      "daily_dollar_volume": 144903936.65485382,
-      "change": -0.01873279116991089,
-      "relative_volume": 0.5334057994055641,
-      "dollar_volume": 277389609.31069374,
-      "momentum": 0.014814828500550048,
-      "signals": [],
-      "eligible": false,
-      "exclusions": [
-        "Outside $0.25\u2013$5 band"
-      ],
-      "source": "https://finance.yahoo.com/quote/RIOT/history/"
-    },
-    {
       "symbol": "BLNK",
-      "date": "2026-12-29",
-      "price": 5.960000038146973,
-      "volume": 99100,
-      "daily_dollar_volume": 590636.003780365,
-      "change": -0.022149262787822477,
-      "relative_volume": 0.5011357729020566,
-      "dollar_volume": 1129148.5228940963,
-      "momentum": 0.006756750225933805,
+      "date": "2026-12-30",
+      "price": 6.559999942779541,
+      "volume": 264400,
+      "daily_dollar_volume": 1734463.9848709106,
+      "change": 0.10067112429400504,
+      "relative_volume": 1.402962883566285,
+      "dollar_volume": 1057380.596180868,
+      "momentum": 0.20588232973867648,
       "signals": [],
       "eligible": false,
       "exclusions": [
@@ -456,38 +352,140 @@
       "source": "https://finance.yahoo.com/quote/BLNK/history/"
     },
     {
-      "symbol": "CHPT",
-      "date": "2026-12-29",
-      "price": 12.520000457763672,
-      "volume": 779800,
-      "daily_dollar_volume": 9763096.356964111,
-      "change": 0.024549933238897204,
-      "relative_volume": 0.4170577585953315,
-      "dollar_volume": 18327759.324157238,
-      "momentum": -0.02795028365517005,
+      "symbol": "HIMS",
+      "date": "2026-12-30",
+      "price": 12.289999961853027,
+      "volume": 10076300,
+      "daily_dollar_volume": 123837726.61561966,
+      "change": -0.02460320716121589,
+      "relative_volume": 0.9859263111495102,
+      "dollar_volume": 137249372.0167017,
+      "momentum": -0.06397563939577,
       "signals": [],
       "eligible": false,
       "exclusions": [
         "Outside $0.25\u2013$5 band"
       ],
-      "source": "https://finance.yahoo.com/quote/CHPT/history/"
+      "source": "https://finance.yahoo.com/quote/HIMS/history/"
+    },
+    {
+      "symbol": "DNA",
+      "date": "2026-12-30",
+      "price": 6.730000019073486,
+      "volume": 1567300,
+      "daily_dollar_volume": 10547929.029893875,
+      "change": -0.06397775166705655,
+      "relative_volume": 0.9844107228098384,
+      "dollar_volume": 11289623.150539398,
+      "momentum": 0.002980623071954014,
+      "signals": [],
+      "eligible": false,
+      "exclusions": [
+        "Outside $0.25\u2013$5 band"
+      ],
+      "source": "https://finance.yahoo.com/quote/DNA/history/"
     },
     {
       "symbol": "BNGO",
-      "date": "2026-12-29",
-      "price": 0.9399999976158142,
-      "volume": 66600,
-      "daily_dollar_volume": 62603.999841213226,
-      "change": -0.01052630588288439,
-      "relative_volume": 0.29522585220976105,
-      "dollar_volume": 233470.2026551962,
-      "momentum": 0.010752677834782398,
+      "date": "2026-12-30",
+      "price": 0.9700000286102295,
+      "volume": 217300,
+      "daily_dollar_volume": 210781.00621700287,
+      "change": 0.031914926670751464,
+      "relative_volume": 0.9709995978372582,
+      "dollar_volume": 232086.0026717186,
+      "momentum": 0.06593406665384194,
       "signals": [],
       "eligible": false,
       "exclusions": [
         "Average daily dollar volume below $1M"
       ],
       "source": "https://finance.yahoo.com/quote/BNGO/history/"
+    },
+    {
+      "symbol": "RIOT",
+      "date": "2026-12-30",
+      "price": 17.0,
+      "volume": 12815900,
+      "daily_dollar_volume": 217870300.0,
+      "change": -0.04548003875526918,
+      "relative_volume": 0.873309508388191,
+      "dollar_volume": 266090551.46857262,
+      "momentum": -0.013921100597706015,
+      "signals": [],
+      "eligible": false,
+      "exclusions": [
+        "Outside $0.25\u2013$5 band"
+      ],
+      "source": "https://finance.yahoo.com/quote/RIOT/history/"
+    },
+    {
+      "symbol": "RIVN",
+      "date": "2026-12-30",
+      "price": 12.729999542236328,
+      "volume": 25659400,
+      "daily_dollar_volume": 326644150.25405884,
+      "change": -0.005468800582456579,
+      "relative_volume": 0.803806485485409,
+      "dollar_volume": 388389636.91254616,
+      "momentum": -0.03120249546224496,
+      "signals": [],
+      "eligible": false,
+      "exclusions": [
+        "Outside $0.25\u2013$5 band"
+      ],
+      "source": "https://finance.yahoo.com/quote/RIVN/history/"
+    },
+    {
+      "symbol": "FCEL",
+      "date": "2026-12-30",
+      "price": 5.71999979019165,
+      "volume": 6209600,
+      "daily_dollar_volume": 35518910.69717407,
+      "change": -0.060755394601921586,
+      "relative_volume": 0.8035175892401935,
+      "dollar_volume": 62858196.42820358,
+      "momentum": -0.08917203836109255,
+      "signals": [],
+      "eligible": false,
+      "exclusions": [
+        "Outside $0.25\u2013$5 band"
+      ],
+      "source": "https://finance.yahoo.com/quote/FCEL/history/"
+    },
+    {
+      "symbol": "SOFI",
+      "date": "2026-12-30",
+      "price": 12.699999809265137,
+      "volume": 42297200,
+      "daily_dollar_volume": 537174431.9324493,
+      "change": -0.006259775068669371,
+      "relative_volume": 0.7859644584899211,
+      "dollar_volume": 695750957.7487564,
+      "momentum": -0.021571628878728766,
+      "signals": [],
+      "eligible": false,
+      "exclusions": [
+        "Outside $0.25\u2013$5 band"
+      ],
+      "source": "https://finance.yahoo.com/quote/SOFI/history/"
+    },
+    {
+      "symbol": "CHPT",
+      "date": "2026-12-30",
+      "price": 11.979999542236328,
+      "volume": 850900,
+      "daily_dollar_volume": 10193781.610488892,
+      "change": -0.04313106196353922,
+      "relative_volume": 0.45287015575561296,
+      "dollar_volume": 18547264.142005444,
+      "momentum": -0.06186381262398888,
+      "signals": [],
+      "eligible": false,
+      "exclusions": [
+        "Outside $0.25\u2013$5 band"
+      ],
+      "source": "https://finance.yahoo.com/quote/CHPT/history/"
     }
   ],
   "whales": [],
@@ -1306,6 +1304,10 @@
           {
             "date": "2026-12-29",
             "equity": 0.9593314504333507
+          },
+          {
+            "date": "2026-12-30",
+            "equity": 0.9593314504333507
           }
         ],
         "trade_log": [
@@ -1483,12 +1485,12 @@
       {
         "name": "momentum",
         "train_return": 0.0035327853778626414,
-        "test_return": -0.04120479734734142,
-        "stress_return": -0.07218447687001532,
-        "drawdown": -0.0586820021537946,
-        "trades": 46,
-        "win_rate": 0.41304347826086957,
-        "profit_factor": 0.49985449152370737,
+        "test_return": -0.04237046582823175,
+        "stress_return": -0.07406052223148879,
+        "drawdown": -0.05964060254439518,
+        "trades": 47,
+        "win_rate": 0.40425531914893614,
+        "profit_factor": 0.49272732230260174,
         "curve": [
           {
             "date": "2026-03-16",
@@ -2272,23 +2274,27 @@
           },
           {
             "date": "2026-12-22",
-            "equity": 0.9587952026526586
+            "equity": 0.9563009630889149
           },
           {
             "date": "2026-12-23",
-            "equity": 0.9587952026526586
+            "equity": 0.9555038223397365
           },
           {
             "date": "2026-12-24",
-            "equity": 0.9587952026526586
+            "equity": 0.9569652502141195
           },
           {
             "date": "2026-12-28",
-            "equity": 0.9587952026526586
+            "equity": 0.9556366791312662
           },
           {
             "date": "2026-12-29",
-            "equity": 0.9587952026526586
+            "equity": 0.9573638205887087
+          },
+          {
+            "date": "2026-12-30",
+            "equity": 0.9576295341717682
           }
         ],
         "trade_log": [
@@ -2445,6 +2451,13 @@
             "exit_date": "2026-11-04",
             "return": 0.07344484006783336,
             "symbol": "BBAI"
+          },
+          {
+            "signal_date": "2026-12-21",
+            "entry_date": "2026-12-22",
+            "exit_date": "2026-12-30",
+            "return": -0.03147304898403891,
+            "symbol": "SOUN"
           },
           {
             "signal_date": "2026-05-27",
@@ -2620,12 +2633,12 @@
       {
         "name": "pullback",
         "train_return": 0.08434241419941554,
-        "test_return": -0.043844096190517094,
-        "stress_return": -0.11136043500964125,
-        "drawdown": -0.08863288788672041,
-        "trades": 105,
-        "win_rate": 0.42857142857142855,
-        "profit_factor": 0.720567657422103,
+        "test_return": -0.04507698556473367,
+        "stress_return": -0.11375513810084036,
+        "drawdown": -0.08880734753570907,
+        "trades": 108,
+        "win_rate": 0.42592592592592593,
+        "profit_factor": 0.7148304934471779,
         "curve": [
           {
             "date": "2026-03-16",
@@ -3409,23 +3422,27 @@
           },
           {
             "date": "2026-12-22",
-            "equity": 0.9564162327014804
+            "equity": 0.9544030974587038
           },
           {
             "date": "2026-12-23",
-            "equity": 0.9561559038094829
+            "equity": 0.9557285042088707
           },
           {
             "date": "2026-12-24",
-            "equity": 0.9561559038094829
+            "equity": 0.9565700560044931
           },
           {
             "date": "2026-12-28",
-            "equity": 0.9561559038094829
+            "equity": 0.9539495075056782
           },
           {
             "date": "2026-12-29",
-            "equity": 0.9561559038094829
+            "equity": 0.9548515706909035
+          },
+          {
+            "date": "2026-12-30",
+            "equity": 0.9549230144352663
           }
         ],
         "trade_log": [
@@ -3605,6 +3622,13 @@
             "symbol": "OPEN"
           },
           {
+            "signal_date": "2026-12-21",
+            "entry_date": "2026-12-22",
+            "exit_date": "2026-12-30",
+            "return": 0.01656891560566498,
+            "symbol": "OPEN"
+          },
+          {
             "signal_date": "2026-11-12",
             "entry_date": "2026-11-13",
             "exit_date": "2026-11-20",
@@ -3679,6 +3703,13 @@
             "entry_date": "2026-12-07",
             "exit_date": "2026-12-14",
             "return": -0.10146746015364261,
+            "symbol": "PLUG"
+          },
+          {
+            "signal_date": "2026-12-21",
+            "entry_date": "2026-12-22",
+            "exit_date": "2026-12-30",
+            "return": -0.0369515792725833,
             "symbol": "PLUG"
           },
           {
@@ -3861,6 +3892,13 @@
             "entry_date": "2026-12-07",
             "exit_date": "2026-12-14",
             "return": -0.10863686502217029,
+            "symbol": "RXRX"
+          },
+          {
+            "signal_date": "2026-12-21",
+            "entry_date": "2026-12-22",
+            "exit_date": "2026-12-30",
+            "return": -0.021219135173403125,
             "symbol": "RXRX"
           },
           {
